@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/pages/EditorPage.tsx","./src/test/setup.ts","./src/types/table.ts","./src/utils/cellOperations.test.ts","./src/utils/cellOperations.ts","./src/utils/jsonTable.test.ts","./src/utils/jsonTable.ts"],"version":"5.9.3"}
